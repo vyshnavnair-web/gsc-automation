@@ -25,5 +25,14 @@
     "slackChannel": "C0B81SA038T",
     "slackThreadTs": "1796715778.843119",
     "requestedBy": "U05388Z6YCE"
+  },
+  {
+    "domain": "https://www.medellin-tickets.com/",
+    "token": "<meta name=\"google-site-verification\" content=\"Io3Rq6mDYvQJaX_Vpka3zzls9zhMIE4w-PlR1mvzMKw\" />",
+    "addedAt": "2026-12-08T07:44:23.616Z",
+    "attempts": 0,
+    "slackChannel": "C0B81SA038T",
+    "slackThreadTs": "1796715863.081659",
+    "requestedBy": "U05388Z6YCE"
   }
 ]
