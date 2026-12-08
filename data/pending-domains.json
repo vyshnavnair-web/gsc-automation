@@ -16,5 +16,14 @@
     "slackChannel": "C0B81SA038T",
     "slackThreadTs": "1796715714.336719",
     "requestedBy": "U05388Z6YCE"
+  },
+  {
+    "domain": "https://www.tours-guatape.com/",
+    "token": "<meta name=\"google-site-verification\" content=\"KP3hY763euLuA5Wtt89FYP3GymmvSNrosCB-qos1h8c\" />",
+    "addedAt": "2026-12-08T07:42:59.469Z",
+    "attempts": 0,
+    "slackChannel": "C0B81SA038T",
+    "slackThreadTs": "1796715778.843119",
+    "requestedBy": "U05388Z6YCE"
   }
 ]
