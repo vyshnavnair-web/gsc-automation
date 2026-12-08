@@ -52,5 +52,14 @@
     "slackChannel": "C0B81SA038T",
     "slackThreadTs": "1796715966.480129",
     "requestedBy": "U05388Z6YCE"
+  },
+  {
+    "domain": "https://www.rainbow-mountain-tours.com/",
+    "token": "<meta name=\"google-site-verification\" content=\"uPDzPqA3IFu2u8BROE138uGmxbVogotIBWuCq-fFopk\" />",
+    "addedAt": "2026-12-08T07:46:53.608Z",
+    "attempts": 0,
+    "slackChannel": "C0B81SA038T",
+    "slackThreadTs": "1796716012.950299",
+    "requestedBy": "U05388Z6YCE"
   }
 ]
