@@ -43,5 +43,14 @@
     "slackChannel": "C0B81SA038T",
     "slackThreadTs": "1796715915.200979",
     "requestedBy": "U05388Z6YCE"
+  },
+  {
+    "domain": "https://www.mendoza-tours.com/",
+    "token": "<meta name=\"google-site-verification\" content=\"ctAi8H8gRX8zuQadufB0ak6F1ymulV5PZDYaolb8w3s\" />",
+    "addedAt": "2026-12-08T07:46:07.024Z",
+    "attempts": 0,
+    "slackChannel": "C0B81SA038T",
+    "slackThreadTs": "1796715966.480129",
+    "requestedBy": "U05388Z6YCE"
   }
 ]
