@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "domain": "https://www.tours-cartagena.com/",
+    "token": "<meta name=\"google-site-verification\" content=\"GK0_WKsvnVWNwA4Nnziz83wOLI8R3Sau2h6G5cyavbU\" />",
+    "addedAt": "2026-12-08T07:21:56.498Z",
+    "attempts": 0,
+    "slackChannel": "C0B81SA038T",
+    "slackThreadTs": "1796714516.077219",
+    "requestedBy": "U05388Z6YCE"
+  }
+]
