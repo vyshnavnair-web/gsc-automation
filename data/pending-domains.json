@@ -1,18 +1,9 @@
 [
   {
-    "domain": "https://www.tours-cartagena.com/",
-    "token": "<meta name=\"google-site-verification\" content=\"GK0_WKsvnVWNwA4Nnziz83wOLI8R3Sau2h6G5cyavbU\" />",
-    "addedAt": "2026-12-08T07:21:56.498Z",
-    "attempts": 0,
-    "slackChannel": "C0B81SA038T",
-    "slackThreadTs": "1796714516.077219",
-    "requestedBy": "U05388Z6YCE"
-  },
-  {
     "domain": "https://www.tours-ushuaia.com/",
     "token": "<meta name=\"google-site-verification\" content=\"Ty2hk6D3qVv5spPphgh6L5WNMjPsqnPk1Zyfy9jnt7I\" />",
     "addedAt": "2026-12-08T07:41:54.967Z",
-    "attempts": 0,
+    "attempts": 1,
     "slackChannel": "C0B81SA038T",
     "slackThreadTs": "1796715714.336719",
     "requestedBy": "U05388Z6YCE"
@@ -21,45 +12,9 @@
     "domain": "https://www.tours-guatape.com/",
     "token": "<meta name=\"google-site-verification\" content=\"KP3hY763euLuA5Wtt89FYP3GymmvSNrosCB-qos1h8c\" />",
     "addedAt": "2026-12-08T07:42:59.469Z",
-    "attempts": 0,
+    "attempts": 1,
     "slackChannel": "C0B81SA038T",
     "slackThreadTs": "1796715778.843119",
-    "requestedBy": "U05388Z6YCE"
-  },
-  {
-    "domain": "https://www.medellin-tickets.com/",
-    "token": "<meta name=\"google-site-verification\" content=\"Io3Rq6mDYvQJaX_Vpka3zzls9zhMIE4w-PlR1mvzMKw\" />",
-    "addedAt": "2026-12-08T07:44:23.616Z",
-    "attempts": 0,
-    "slackChannel": "C0B81SA038T",
-    "slackThreadTs": "1796715863.081659",
-    "requestedBy": "U05388Z6YCE"
-  },
-  {
-    "domain": "https://www.cantabria-tours.com/",
-    "token": "<meta name=\"google-site-verification\" content=\"Nob7oOo34s_97FXeYCHtc4wkgqzSYj-ZN1W3lZNi7sc\" />",
-    "addedAt": "2026-12-08T07:45:15.849Z",
-    "attempts": 0,
-    "slackChannel": "C0B81SA038T",
-    "slackThreadTs": "1796715915.200979",
-    "requestedBy": "U05388Z6YCE"
-  },
-  {
-    "domain": "https://www.mendoza-tours.com/",
-    "token": "<meta name=\"google-site-verification\" content=\"ctAi8H8gRX8zuQadufB0ak6F1ymulV5PZDYaolb8w3s\" />",
-    "addedAt": "2026-12-08T07:46:07.024Z",
-    "attempts": 0,
-    "slackChannel": "C0B81SA038T",
-    "slackThreadTs": "1796715966.480129",
-    "requestedBy": "U05388Z6YCE"
-  },
-  {
-    "domain": "https://www.rainbow-mountain-tours.com/",
-    "token": "<meta name=\"google-site-verification\" content=\"uPDzPqA3IFu2u8BROE138uGmxbVogotIBWuCq-fFopk\" />",
-    "addedAt": "2026-12-08T07:46:53.608Z",
-    "attempts": 0,
-    "slackChannel": "C0B81SA038T",
-    "slackThreadTs": "1796716012.950299",
     "requestedBy": "U05388Z6YCE"
   }
 ]
