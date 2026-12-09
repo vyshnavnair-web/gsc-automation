@@ -1,1 +1,11 @@
-[]
+[
+  {
+    "domain": "https://www.sharm-el-sheikh-tours.com/",
+    "token": "<meta name=\"google-site-verification\" content=\"B5D4Jo7Fz5gaNFdGrDJtTxR03Y5nNg_h6Gj5bamjrxU\" />",
+    "addedAt": "2026-12-09T05:35:04.194Z",
+    "attempts": 0,
+    "slackChannel": "C0B81SA038T",
+    "slackThreadTs": "1796794503.719319",
+    "requestedBy": "U078UMJR1CL"
+  }
+]
